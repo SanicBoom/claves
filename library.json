@@ -1,0 +1,20 @@
+{
+  "name": "claves",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "1_hit_v1_rr1": "Claves1_Hit_v1_rr1_Mid.wav",
+    "1_hit_v2_rr1": "Claves1_Hit_v2_rr1_Mid.wav",
+    "1_hit_v3_rr1": "Claves1_Hit_v3_rr1_Mid.wav",
+    "2_hit_v1_rr1": "Claves2_Hit_v1_rr1_Mid.wav",
+    "2_hit_v2_rr1": "Claves2_Hit_v2_rr1_Mid.wav",
+    "2_hit_v3_rr1": "Claves2_Hit_v3_rr1_Mid.wav",
+    "legacy_ff": "legacy/claves_ff.wav",
+    "legacy_mf": "legacy/claves_mf.wav",
+    "legacy_mf_2": "legacy/claves_mf_2.wav",
+    "legacy_mf_3": "legacy/claves_mf_3.wav",
+    "legacy_mp": "legacy/claves_mp.wav",
+    "legacy_pp1": "legacy/claves_pp1.wav"
+  }
+}
